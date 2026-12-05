@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0041-first-missing-positive) |
+| [0055-jump-game](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0075-sort-colors) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0877-stone-game](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0877-stone-game) |
@@ -254,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/princesharma0007/Leetcode-Questions/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/princesharma0007/Leetcode-Questions/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/princesharma0007/Leetcode-Questions/tree/master/1757-recyclable-and-low-fat-products) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
