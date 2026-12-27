@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/princesharma0007/Leetcode-Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/princesharma0007/Leetcode-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/princesharma0007/Leetcode-Questions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3894-traffic-signal-color](https://github.com/princesharma0007/Leetcode-Questions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,10 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/princesharma0007/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3894-traffic-signal-color](https://github.com/princesharma0007/Leetcode-Questions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/princesharma0007/Leetcode-Questions/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/princesharma0007/Leetcode-Questions/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
